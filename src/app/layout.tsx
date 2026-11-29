@@ -1,10 +1,11 @@
+
 import type { Metadata } from 'next';
 import { Inter, Bebas_Neue } from 'next/font/google';
-import { Analytics } from "@vercel/analytics/next"
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 import { ThemeProvider } from '@/components/theme-provider';
 import { I18nProvider } from '@/contexts/i18n-provider';
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({ 
   subsets: ['latin'],
@@ -38,6 +39,7 @@ export default function RootLayout({
         >
           <I18nProvider>
             {children}
+            <Analytics />
             <Toaster />
           </I18nProvider>
         </ThemeProvider>
