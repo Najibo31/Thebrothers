@@ -310,7 +310,7 @@
             "description": "Progressez, entraînez-vous et relevez le défi pendant les vacances de Noël avec HandFight !",
             "cta": "Réserver ma place",
             "footer": "Places limitées ! Inscrivez-vous dès maintenant.",
-            "image": "https://i.postimg.cc/nV9x13js/Modele-de-visuel-modifiable-(1).jpg"
+            "image": "https://i.postimg.cc/BbzJXGCx/Modele-de-visuel-modifiable-(2).jpg"
         },
         "upcoming_title": "Événements à Venir",
         "upcoming_bmf": {
@@ -346,7 +346,7 @@
             "weeks_label": "Sessions disponibles",
             "weeks": ["Semaine 1 : Du lundi 21 au jeudi 24 décembre", "Semaine 2 : Du lundi 28 au jeudi 31 décembre"],
             "hours_label": "Horaires",
-            "hours": "8h30 à 16h00",
+            "hours": "8H30 à 16H",
             "program_label": "Valeurs & Programme",
             "program": ["Discipline & Respect", "Confiance & Amitié", "Progression & Plaisir", "Partage & Maîtrise"],
             "rates_label": "Tarifs par session",
